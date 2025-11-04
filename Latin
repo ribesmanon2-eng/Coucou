@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="la">
+<head>
+  <meta charset="utf-8">
+  <title>Inferni Oblationes (Ludus)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 2rem; background:#0b0b0b; color:#eee; }
+    .card { background:#151515; padding:1.4rem; border-radius:10px; max-width:820px; margin:2rem auto; box-shadow:0 8px 30px rgba(0,0,0,0.6); }
+    h1 { margin-top:0; font-size:1.7rem; }
+    .buttons { margin-top:1rem; display:flex; gap:0.6rem; flex-wrap:wrap; }
+    a.button { text-decoration:none; padding:0.6rem 1rem; border-radius:8px; background:#2b6ef6; color:white; font-weight:600; }
+    p.warning { color:#ffd966; font-weight:700; }
+    footer { font-size:0.85rem; margin-top:1rem; color:#bbb; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Inferni Oblationes (Ludus)</h1>
+    <p class="warning"><strong>Notice :</strong> Hic locus est <strong>fictus</strong>. Nullae vitae hominum capientur.</p>
+
+    <p>Eligite unam optionem ad procedendum (hic omnia sunt simulata):</p>
+
+    <ul>
+      <li><strong>Sacrificium fictum</strong> — offerto candela vel crustulum (simulatio).</li>
+      <li><strong>Oblatio pecuniaria</strong> — donatio (suggeritur destinare ad caritatem).</li>
+      <li><strong>Paga per chartam</strong> — simulationem transactionis.</li>
+    </ul>
+
+    <div class="buttons">
+      <!-- Remplace "#" par le vrai lien de ton système de paiement ou par un lien interne -->
+      <a class="button" href="#" onclick="alert('Simulation : sacrificium fictum')">Sacrificium fictum</a>
+      <a class="button" href="#" onclick="alert('Simulation : donatio caritati')">Oblatio (Donatio)</a>
+      <a class="button" href="#" onclick="alert('Simulation : paga per chartam')">Paga per chartam</a>
+    </div>
+
+    <hr>
+    <p>Si vis, dirige dona ad unam associationem reale — hoc adbitur bonum et ethicum.</p>
+
+    <footer>Pagina creata pro opere scholae. Contenta ficta. — Datum: <span id="today"></span></footer>
+  </div>
+
+  <script>
+    document.getElementById('today').textContent = new Date().toLocaleDateString('fr-FR');
+  </script>
+</body>
+</html>
